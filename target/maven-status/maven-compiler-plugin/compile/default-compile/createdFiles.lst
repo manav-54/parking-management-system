@@ -1,0 +1,5 @@
+com/parking/Main.class
+com/parking/model/ParkingSlot.class
+com/parking/model/Vehicle.class
+com/parking/service/ParkingService.class
+com/parking/db/DatabaseConnection.class
